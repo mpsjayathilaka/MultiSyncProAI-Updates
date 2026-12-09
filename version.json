@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "release_date": "2026-12-09",
+  "download_url": "https://github.com/mpsjayathilaka/MultiSyncProAI-Updates/releases/latest/download/MultiSyncProAI_Setup_v1.0.0.exe",
+  "changelog": [
+    "Initial release with 10x faster --onedir + FFmpeg pipe engine",
+    "100% offline Hybrid Audio + Visual AI (Flash & Motion) Multi-Cam Sync",
+    "Cinema & Wedding Scene Clustering with HFR Slow-Mo isolation"
+  ]
+}
